@@ -84,7 +84,7 @@ The ALU is verified using the following approach:
 │
 ├── alu_8_bit.sv
 ├── alu_8_bit_tb.sv
-├── 8_Bit_ALU.vcd
+├── waveform.png
 └── README.md
 ```
 

@@ -1,6 +1,5 @@
 // Testbench
 
-
 module alu_8_bit_tb;
   logic [7:0] a;
   logic [7:0] b;
